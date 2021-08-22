@@ -15,6 +15,7 @@ Installing RL_for_ksp packages on Mac with apple silicon, Big Sur
 `export SYSTEM_VERSION_COMPAT=1`<br>
 <br>
 cd [repo_folder]<br>
+`pipenv --rm`<br>
 `pipenv shell`<br>
 `pipenv install`<br>
 
