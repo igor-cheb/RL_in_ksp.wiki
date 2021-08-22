@@ -1,5 +1,7 @@
 Installing RL_for_ksp packages on Mac with apple silicon, Big Sur
 
+Start terminal under **Rosetta mode**.<br>
+
 `brew install pyenv`<br>
 `brew install pipenv`<br>
 <br>
