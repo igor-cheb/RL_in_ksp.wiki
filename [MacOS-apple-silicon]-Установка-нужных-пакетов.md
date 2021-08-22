@@ -18,7 +18,7 @@ cd [repo_folder]<br>
 `pipenv --rm`<br>
 `pipenv shell`<br>
 `pipenv install`<br>
-
+`export PYTHONPATH="${PYTHONPATH}:$(pwd)/src"`<br>
 
 ------- the end --------
 
