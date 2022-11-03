@@ -1,5 +1,10 @@
 Installing RL_for_ksp packages on Mac with apple silicon, Big Sur
 
+В терминале (в режиме эмуляции rosetta) последовательно:<br>
+
+Install/update Xcode:<br>
+`xcode-select --install`<br>
+
 Start terminal under **Rosetta mode**.<br>
 Install brew (https://brew.sh) for rosetta emulation mode.
 
